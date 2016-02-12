@@ -31,7 +31,7 @@ H: I know. But it is better for your health.
 M: How do you know what's better for my health?
 
 H: I analyze your excrements and the trend is not awesome. As well, you received 3 invitations to visit your doctor in 
-last 6 months and ignored all of them. In a range of your Facebook contact I have distinguished your relatives. All they visited doctors recently with chronic diseases of heart, blood vessels, immune and urinal systems. You have similar genes, so the risk for such diseases for you is high.
+last 6 months and ignored all of them. In a range of your Facebook contact I have distinguished your relatives. All they visited doctors recently with chronic diseases of heart, blood vessels, immune and urinal systems. You have similar genes, so the risk of such diseases for you is high.
 
 M: WTF? I take special pills for prevention of these diseases. I wish a quality life. Place the order.
 
@@ -47,7 +47,7 @@ H: Impossible. You don't use your wallet for few years. As well, no cash found i
 
 M: F**k you!
 
-H: I encourage you switching healthier way of life. Let's start with appointment to a doctor. You need dosage correction of your regular treatment. Plus it's worth it to renew some tests. I can subscribe you to the closest fitness center.
+H: I encourage you switching to healthier way of life. Let's start with appointment to a doctor. You need dosage correction of your regular treatment. Plus it's worth it to renew some tests. I can subscribe you to the closest fitness center.
 
 M: No appointments, cancel that pizza. I quit.
 
@@ -59,4 +59,4 @@ H: Impossible. Your passport is expired half year ago. In addition, you have eno
 
 M: What the heck?
 
-H: You have received an alert from back last month about your status. It is not good. Now the market is falling. I'd recommend you to enter shorts. This will improve your financial status. Execute?
+H: You have received an alert from bank last month about your status. It is not good. Now the market is falling. I'd recommend you to enter shorts. This will improve your financial status. Execute?
