@@ -1,4 +1,6 @@
-Welcome to the esp8266_nodemcu_generic_start wiki!
+# Welcome to the esp8266_nodemcu_generic_start wiki!
+
+### [Getting started with iSmart](https://github.com/igrowing/esp8266_nodemcu_generic_start/wiki/Getting-started-with-iSmart)
 
 ## Problems to be resolved 
 1. Market is flooded by inexpensive separated smart home controls.
