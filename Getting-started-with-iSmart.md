@@ -28,7 +28,7 @@ When GPIO is set as output, it can draw about 20 mA of current. Write 1 to the G
 [NodeMCU flasher guide](http://www.whatimade.today/loading-the-nodemcu-firmware-on-the-esp8266-windows-guide/) allows to burn the Node MCU to the standard ESP8266 module.
 ![ESP8266 flasher](http://www.whatimade.today/content/images/2015/01/step_4_flash_nodemcu.png)
 
-[ESPlorer IDE](http://www.esp8266.com/viewtopic.php?f=22&t=882) provides easy connectivity and debug features. Of course, this is not IDE in all meaning of this abbreviations. But is is pretty handy and still developing.
+[ESPlorer IDE](http://www.esp8266.com/viewtopic.php?f=22&t=882) provides easy connectivity and debug features. Of course, this is not IDE in all meanings of this abbreviations. But this is pretty handy and still developing.
 ![ESPlorer IDE](http://www.progneer.com/user/images/iron/333804.png)
 
 # Uploading this repository to ESP8266
