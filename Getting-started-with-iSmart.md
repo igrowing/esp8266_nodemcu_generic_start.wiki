@@ -50,10 +50,21 @@ For automated programming of ESP8266 the following circuit can be used:
 
 This circuit doesn't have Reset and Prog button. They are automated with RTS and DTR signals of regular UART port.
 
-[esptool](https://github.com/themadinventor/esptool)is used for automated firmware upload. Prerequisite for the esptool is pyserial: [how to install pyserial](https://pyserial.readthedocs.org/en/latest/pyserial.html#installation).
+### Step 1
+Connect new ESP8266 module to the burning device above.
+
+### Step 2
+Burn the NodeMCU firmware.
+[esptool](https://github.com/themadinventor/esptool) is used for automated firmware upload. Prerequisite for the esptool is pyserial: [how to install pyserial](https://pyserial.readthedocs.org/en/latest/pyserial.html#installation).
 
 Run under Windows example:
 `esptool.py -p COM17 write_flash 0x00000 nodemcu_image.bin`
 
 Run under Linux example:
 `esptool.py -p /dev/ttyS0 write_flash 0x00000 nodemcu_image.bin`
+
+### Step 3
+Write all generic basic files.
+[Simple file-writing tool](https://github.com/igrowing/esp2866_tools/blob/master/nodemcu/upload_file.py) to be used in a batch mode.
+
+That's it. The new module is ready for initialization and work.
