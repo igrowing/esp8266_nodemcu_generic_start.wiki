@@ -49,3 +49,11 @@ For automated programming of ESP8266 the following circuit can be used:
 ![ESP8266 programmer circuit](http://cdn2.bigcommerce.com/server800/a8995/product_images/uploaded_images/esp-to-serial.png?t=1440459474)
 
 This circuit doesn't have Reset and Prog button. They are automated with RTS and DTR signals of regular UART port.
+
+[esptool](https://github.com/themadinventor/esptool)is used for automated firmware upload. Prerequisite for the esptool is pyserial: [how to install pyserial](https://pyserial.readthedocs.org/en/latest/pyserial.html#installation).
+
+Run under Windows example:
+`esptool.py -p COM17 write_flash 0x00000 nodemcu_image.bin`
+
+Run under Linux example:
+`esptool.py -p /dev/ttyS0 write_flash 0x00000 nodemcu_image.bin`
