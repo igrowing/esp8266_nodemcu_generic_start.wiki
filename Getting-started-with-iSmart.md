@@ -65,6 +65,8 @@ Run under Linux example:
 
 ### Step 3
 Write all generic basic files.
-[Simple file-writing tool](https://github.com/igrowing/esp2866_tools/blob/master/nodemcu/upload_file.py) to be used in a batch mode.
+[Simple file-writing tool](https://github.com/igrowing/esp2866_tools/blob/master/nodemcu/upload_file.py) to be used in a batch mode. All lua files will be compiled into .lc files and removed except init.lua.
+
+`upload_file.py COM17 init.lua`
 
 That's it. The new module is ready for initialization and work.
