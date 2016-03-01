@@ -2,7 +2,7 @@
 (Skip this if you have decided about HW)
 
 No matter what board of ESP8266 you choose the common connectivity is the same. It is driven by functionality. The basic functionality requires initial programming ability and hold-up resistors. The advanced wire up gives reset function, deep sleep function. One of the simplest and comprehensive schematics is:
-![ESP8266 start up schematics](http://esp8266.ru/wp-content/uploads/scheme-full-autoprog1-1024x586.jpg)
+![ESP8266 start up schematics](http://esp8266.ru/wp-content/uploads/scheme-full.jpg)
 
 Basically, the ESP8266 requires 3V DC power. The power can be supplied from batteries, or from voltage regulator, or from dedicated power supply.
 
