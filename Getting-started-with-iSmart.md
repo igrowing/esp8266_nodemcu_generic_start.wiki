@@ -12,7 +12,7 @@ For basic R&D platform ready module with power supply and USB converter can be u
 ![NodeMCU ESP8266 Development board](http://g02.a.alicdn.com/kf/HTB1nIBhIpXXXXXkaXXXq6xXFXXXT/High-Quality-NodeMCU-Devkit-1-0-WIFI-Network-Development-Board-Based-ESP8266-Random-Color.jpg)
 
 WeMos mini is nice platform for development: 
-[You get the miniature shield with all the jazz ready to work for $4.](http://g02.a.alicdn.com/kf/HTB1gkBSLpXXXXbnXVXXq6xXFXXXg/202831103/HTB1gkBSLpXXXXbnXVXXq6xXFXXXg.jpg)
+![You get the miniature shield with all the jazz ready to work for $4.](http://g02.a.alicdn.com/kf/HTB1gkBSLpXXXXbnXVXXq6xXFXXXg/202831103/HTB1gkBSLpXXXXbnXVXXq6xXFXXXg.jpg)
 And they have [some shield extensions](http://www.wemos.cc/Products/mini_shields.html).
 
 Most GPIOs are not connected in the circuit above. You can connect them as you wish. Useful tip is a button that multiplexed with an LED. The connection can be seen here: [Button + LED multiplexer](http://www.digikey.com/schemeit/#2cr9)
